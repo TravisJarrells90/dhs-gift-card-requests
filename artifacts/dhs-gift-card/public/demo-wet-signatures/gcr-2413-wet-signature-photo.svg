@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Wet signature photo for GCR-2413</title>
+  <desc id="desc">A grayscale handwritten signature on a scanned form.</desc>
+  <rect width="1200" height="700" fill="#f7f7f5"/>
+  <rect x="36" y="36" width="1128" height="628" rx="8" fill="#fff" stroke="#c7c7c2" stroke-width="3"/>
+  <text x="84" y="112" fill="#666" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2">DHS GIFT CARD HANDOFF FORM</text>
+  <line x1="84" y1="144" x2="1116" y2="144" stroke="#d4d4cf" stroke-width="2"/>
+  <text x="84" y="214" fill="#767676" font-family="Arial, sans-serif" font-size="18">Request ID</text>
+  <text x="260" y="214" fill="#222" font-family="Arial, sans-serif" font-size="20" font-weight="700">GCR-2413</text>
+  <text x="84" y="270" fill="#767676" font-family="Arial, sans-serif" font-size="18">Client acknowledgment</text>
+  <line x1="84" y1="326" x2="1116" y2="326" stroke="#9b9b96" stroke-width="2"/>
+  <path d="M155 306 C185 257 196 359 226 306 S267 279 287 309 C309 343 335 339 355 296 C375 252 383 352 417 314 C445 284 465 298 484 321 C510 350 546 331 566 292 C583 260 601 317 623 321 C658 327 673 276 692 299 C715 326 738 337 768 302 C789 278 799 350 824 322 C849 294 866 294 889 322" fill="none" stroke="#1f2933" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <text x="84" y="388" fill="#777" font-family="Arial, sans-serif" font-size="15">Wet signature captured at handoff</text>
+  <text x="84" y="550" fill="#969696" font-family="Arial, sans-serif" font-size="16">ATTACHED TO REQUEST GCR-2413</text>
+  <text x="84" y="592" fill="#aaa" font-family="Arial, sans-serif" font-size="14">Uploaded by Riley K. · In-Home Worker · May 12, 2024</text>
+</svg>

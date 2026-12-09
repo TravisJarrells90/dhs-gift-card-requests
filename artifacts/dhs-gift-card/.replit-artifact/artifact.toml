@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "DHS Gift Card Requests"
+description = "A grayscale Material-style operations app for DHS staff to submit, approve, acknowledge, fulfill, and report on gift card requests, including direct-client and authorized-proxy workflows."
+version = "1.0.0"
+id = "artifacts/dhs-gift-card"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23068
+
+[services.development]
+run = "pnpm --filter @workspace/dhs-gift-card run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dhs-gift-card", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/dhs-gift-card/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23068"
+BASE_PATH = "/"

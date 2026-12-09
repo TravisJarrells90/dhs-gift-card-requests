@@ -1,0 +1,138 @@
+Functional Requirements
+Request Sub
+mission
+Accessib
+ility link
+User logs in with county credentials
+User enters required fields
+client ID, amount, merchant category, justification, program
+Valid email (required by Tango)
+Specific amount of Gift Card
+Type of Gift Card
+Email address of the recipients
+Proxy Distribution Pathway
+Eligib
+ility: Client lacks a valid email address or cannot reliab
+ly access digital
+communications (transient contact, shelter access only, or other documented barrier).
+Proxy roles: Caseworker or In
+-Home Worker may receive the card email as PROXY and
+deliver to client.
+Form copy must clearly state PROXY role; request UI includes a checkb
+ox “Client unab
+le
+to receive digitally — send to Proxy.”
+Mandatory acknowledgment at handoff: Client digitally signs; proxy co
+-signs. If e
+-sign
+not feasib
+le, wet signature is photographed and uploaded; the order remains in a
+PENDING-ACK state until captured.
+Inventory controls: Physical card issuance minimized; if used, draw from small central
+stock. Every physical card requires pre
+-
+handoff acknowledgment unless emergency
+exception is invoked by supervisor.
+System validates inputs
+User can view past requests tied to the client
+Audit logging As fiscal staff, I need a
+full audit trail of actions
+View past requests by
+client
+As a worker, I need to
+see previous support
+provided
+Exportab
+le reports As analysts, we need
+data extract capab
+ility
+Approval Workflow
+Request routed based on program
+Approver notified automatically
+Approval layers reflect real
+-world workflow:
+≤ $50 approved by In‑Home Navigator
+$50 approved by ROD or Clinical Manager
+Placement/TAY: routed through Brooke → Britt → Pickup coordination
+Approver approves or denies with required decesion and Justification
+Acknowledgment Requirement (Pre
+-
+Delivery / Pre
+-
+Activation)
+System must present an acknowledgment flow and capture client signature (e
+-sign or in
+-
+person signature captured digitally)
+b
+efore any Tango order is placed OR b
+efore a delivered
+card can
+b
+e activated.
+For digital cards: the platform gates fulfillment by requiring acknowledgment b
+the Tango API call (preferred), or configures a card that cannot b
+e activated until
+acknowledgment is recorded (if vendor supports activation gating).
+efore initiating
+For proxy deliveries: acknowledgment is collected at handoff to client; proxy and client b
+attest digitally within the same flow (timestamp + geo optional).
+oth
+Audit log must record: who initiated request, who o
+btained acknowledgment, time, method
+(e
+-sign, wet signature captured as photo), and linkage to request ID and external reference ID
+used with Tango.
+Tango Integration
+-= Steve Shantz has historic knowledge on Tango Integtrations
+Approved requests sent automatically to Tango
+System receives card link and fulfillment status
+Digital card delivered or mailed based on configuration
+Required fields for API calls: template info, account info, client email, external reference ID
+(visit/case ID).
+Returned order ID must b
+e tracked for each request to enab
+le resub
+mission and
+reconciliation.
+System must validate email addresses and handle rejections gracefully, allowing for
+editing and resub
+mission.
+Real
+-time processing is possib
+Approval workflow should b
+le and should b
+e configurab
+e considered for future phases.
+le to allow supervisor review b
+efore payment
+sub
+mission.
+Reference: Get a list of Orders placed under this Platform. .
+Tracking and Reporting
+Approved requests auto‑sent to Tango
+System receives card link + fulfillment status
+Delivery can
+b
+e:
+instantly digital
+emailed
+mailed (if configured via Alliance workflow)
+Track redemption status (if Tango supports it)
+Tracking & Reporting
+Real‑time spend tracking by client, office, program
+b
+ility to see merchant distribution
+Exportab
+le data for dash
+b
+oards
+Historical reconciliation reporting
+Policy‑driven filtering
+Optional receipt capture for future 4E reim
+bursement considerations
+Security and Audit Logging
+Log request creation
+Log approval or denial
+Log fulfillment
+Log access to client data

@@ -19,3 +19,12 @@ PORT=3000 BASE_PATH=/ pnpm --filter @workspace/dhs-gift-card run dev
 pnpm --filter @workspace/dhs-gift-card run typecheck
 PORT=4173 BASE_PATH=/ pnpm --filter @workspace/dhs-gift-card run build
 ```
+
+## Sharing a hosted build
+
+The app is a static front end, so the production build can be hosted anywhere.
+
+- **Netlify:** `netlify.toml` holds the build command and publish folder (`artifacts/dhs-gift-card/dist/public`).
+- **Relative paths:** build with `BASE_PATH=./` when the app will be served from a sub-path or an embedded viewer.
+
+Each visitor's requests and audit entries are kept in their own browser's local storage; nothing is shared between users yet.

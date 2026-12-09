@@ -1,0 +1,15 @@
+# Static deploy of the DHS Gift Card Requests prototype (front end only).
+[build]
+  command = "pnpm --filter @workspace/dhs-gift-card run build"
+  publish = "artifacts/dhs-gift-card/dist/public"
+
+[build.environment]
+  NODE_VERSION = "24"
+  PORT = "4173"
+  BASE_PATH = "/"
+  NODE_ENV = "production"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
